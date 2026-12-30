@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.env.*
+pdf_qa_data/
+*.pdf
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
